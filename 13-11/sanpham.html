@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <title>Sản phẩm bán chạy</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f7fb;
+      color: #333;
+    }
+    .card {
+      border: none;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+      transition: transform 0.3s;
+      height: 100%;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card-img-top {
+      height: 300px;
+      object-fit: cover;
+      transition: transform 0.3s;
+    }
+    .card:hover .card-img-top {
+      transform: scale(1.05);
+    }
+    .price-sale {
+      color: #e11d48;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .price-old {
+      color: #94a3b8;
+      text-decoration: line-through;
+      font-size: 16px;
+    }
+    .btn-custom {
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      border: none;
+      border-radius: 25px;
+      padding: 10px 24px;
+      font-weight: 600;
+      color: white;
+    }
+    .btn-custom:hover {
+      background: #1e40af;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+
+  <div class="container-fluid p-4 bg-primary text-white text-center">
+    <h1>Sản Phẩm Bán Chạy Nhất</h1>
+    <p class="mb-0">Những mẫu thiết kế được khách hàng yêu thích và săn đón nhiều nhất</p>
+  </div>
+
+  
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Logo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="bi bi-house-add"></i> Trang chủ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="sanpham.html"><i class="bi bi-cup"></i> Sản phẩm</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="lienhe.html"><i class="bi bi-phone"></i> Liên hệ</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="text" placeholder="Search">
+          <button class="btn btn-primary me-2" type="button">Search</button>
+          <button class="btn btn-primary text-nowrap" type="button"><i class="bi bi-cart"></i> Giỏ hàng</button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-5">
+    <div class="row g-4 justify-content-center">
+      
+      <!-- Sản phẩm 1 -->
+      <div class="col-md-5">
+        <div class="card position-relative">
+          <span class="badge bg-danger position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill fs-6 z-1">
+            <i class="bi bi-fire"></i> Bán chạy #1
+          </span>
+          <img src="buoi11/daibangxanh.jpg" class="card-img-top" alt="Áo Đại Bàng">
+          <div class="card-body text-center p-4">
+            <h3 class="card-title fw-bold text-dark">Áo Đại Bàng Xanh</h3>
+            <p class="text-muted">Chất liệu cotton 100% thoáng mát, họa tiết in sắc nét không bong tróc, form rộng trẻ trung.</p>
+            <div class="my-3">
+              <span class="price-sale me-2">150.000đ</span>
+              <span class="price-old">220.000đ</span>
+            </div>
+            <div class="d-flex justify-content-center gap-2">
+              <a href="trangcon.html" class="btn btn-outline-primary rounded-pill px-4 fw-semibold">Chi tiết</a>
+              <button class="btn btn-custom"><i class="bi bi-cart-plus"></i> Mua ngay</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+  
+      <div class="col-md-5">
+        <div class="card position-relative">
+          <span class="badge bg-warning text-dark position-absolute top-0 start-0 m-3 px-3 py-2 rounded-pill fs-6 z-1">
+            <i class="bi bi-star-fill"></i> Bán chạy #2
+          </span>
+          <img src="buoi11/shondo4.jpg" class="card-img-top" alt="Dép shondo học sinh">
+          <div class="card-body text-center p-4">
+            <h3 class="card-title fw-bold text-dark">Dép Shondo Học Sinh</h3>
+            <p class="text-muted">Đế phylon siêu nhẹ, chống trơn trượt cực tốt, quai dù bền bỉ phù hợp đi học và đi chơi.</p>
+            <div class="my-3">
+              <span class="price-sale me-2">489.000đ</span>
+              <span class="price-old">550.000đ</span>
+            </div>
+            <div class="d-flex justify-content-center gap-2">
+              <a href="dep.html" class="btn btn-outline-primary rounded-pill px-4 fw-semibold">Chi tiết</a>
+              <button class="btn btn-custom"><i class="bi bi-cart-plus"></i> Mua ngay</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+  
+
+  <div class="container">
+    <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+      <span class="text-body-secondary">© 2026 Company, Inc</span>
+      <a href="https://www.facebook.com/gia.phat.932343" target="_blank" class="btn btn-primary rounded-pill px-3">
+        <i class="bi bi-facebook"></i> Fanpage FB
+      </a>
+    </footer>
+  </div>
+
+</body>
+</html>

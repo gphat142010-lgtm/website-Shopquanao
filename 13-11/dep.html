@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <title>Chi tiết sản phẩm - Dép shondo học sinh</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f5f7fb;
+      color: #333;
+    }
+
+    .product-detail-img {
+      max-height: 420px;
+      width: 100%;
+      object-fit: cover;
+      border-radius: 12px;
+    }
+
+    .product-price {
+      color: #e11d48;
+      font-size: 26px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Thanh Navbar -->
+  <nav class="navbar navbar-expand-sm navbar-dark bg-dark mb-4">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html">Logo</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mynavbar">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mynavbar">
+        <ul class="navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><i class="bi bi-house-add"></i> Trang chủ</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" href="shondo.html"><i class="bi bi-cup"></i> Sản phẩm</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"><i class="bi bi-phone"></i> Liên hệ</a>
+          </li>
+        </ul>
+        <form class="d-flex">
+          <input class="form-control me-2" type="text" placeholder="Search">
+          <button class="btn btn-primary me-2" type="button">Search</button>
+          <button class="btn btn-primary text-nowrap" type="button">
+            <i class="bi bi-cart"></i> Giỏ hàng (<span id="cartCount">0</span>)
+          </button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Nội dung chính 2 cột -->
+  <div class="container">
+    <div class="row g-5">
+
+      <!-- Cột trái: Chi tiết sản phẩm -->
+      <div class="col-md-8">
+        <h3 class="pb-4 mb-4 fst-italic border-bottom">
+          Chi tiết sản phẩm
+        </h3>
+
+        <article class="blog-post">
+          <div class="row g-4 align-items-center mb-4">
+            <div class="col-md-6">
+              <img src="buoi11/shondo4.jpg" alt="Dép shondo học sinh" class="product-detail-img border">
+            </div>
+            <div class="col-md-6">
+              <h2 class="blog-post-title mb-2">Dép shondo học sinh</h2>
+              <p class="blog-post-meta text-muted mb-2">Mã SP: SD-489 | Tình trạng: Còn hàng</p>
+              <p class="product-price mb-3">Giá 489k</p>
+              <p class="mb-3">Mẫu sandal học sinh năng động với quai dù mềm mại, đế Phylon siêu nhẹ êm chân, bám đường tốt, phù hợp mang đi học và đi chơi cả ngày.</p>
+
+              <!-- Chọn size -->
+              <div class="mb-3">
+                <label class="form-label fw-semibold">Chọn size:</label>
+                <div id="sizeGroup">
+                  <button type="button" class="btn btn-outline-primary btn-sm me-1 size-btn active">37</button>
+                  <button type="button" class="btn btn-outline-primary btn-sm me-1 size-btn">38</button>
+                  <button type="button" class="btn btn-outline-primary btn-sm me-1 size-btn">39</button>
+                  <button type="button" class="btn btn-outline-primary btn-sm me-1 size-btn">40</button>
+                  <button type="button" class="btn btn-outline-primary btn-sm size-btn">41</button>
+                </div>
+              </div>
+
+              <!-- Số lượng -->
+              <div class="mb-3 d-flex align-items-center gap-2">
+                <label for="qtyInput" class="form-label fw-semibold mb-0">Số lượng:</label>
+                <input type="number" id="qtyInput" class="form-control w-25" value="1" min="1">
+              </div>
+
+              <button type="button" id="addToCartBtn" class="btn btn-primary">
+                <i class="bi bi-cart-plus me-1"></i> Thêm vào giỏ hàng
+              </button>
+              <a href="index.html" class="btn btn-outline-secondary ms-2">Quay lại</a>
+            </div>
+          </div>
+
+          <blockquote class="blockquote bg-white p-3 rounded border-start border-4 border-primary">
+            <p class="mb-0">Thiết kế trẻ trung chuẩn phong cách học đường, quai dán chắc chắn dễ điều chỉnh ôm sát bàn chân và không gây hầm bí khi mang lâu.</p>
+          </blockquote>
+
+          <p>Dép shondo học sinh là lựa chọn hàng đầu cho các bạn trẻ yêu thích sự gọn nhẹ, bền bỉ, dễ dàng vệ sinh và nhanh khô ngay cả khi đi mưa.</p>
+
+          <h3>Bảng kích thước tham khảo</h3>
+          <p>Bạn có thể đo chiều dài bàn chân (từ gót đến ngón dài nhất) để chọn size dép chuẩn nhất:</p>
+          <table class="table table-bordered bg-white">
+            <thead class="table-light">
+              <tr>
+                <th>Size</th>
+                <th>Chiều dài bàn chân</th>
+                <th>Ghi chú</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>37</td>
+                <td>23.0 cm - 23.5 cm</td>
+                <td>Form chuẩn</td>
+              </tr>
+              <tr>
+                <td>38</td>
+                <td>23.6 cm - 24.0 cm</td>
+                <td>Form chuẩn</td>
+              </tr>
+              <tr>
+                <td>39</td>
+                <td>24.1 cm - 24.5 cm</td>
+                <td>Form chuẩn</td>
+              </tr>
+              <tr>
+                <td>40</td>
+                <td>24.6 cm - 25.0 cm</td>
+                <td>Form chuẩn</td>
+              </tr>
+              <tr>
+                <td>41</td>
+                <td>25.1 cm - 25.5 cm</td>
+                <td>Form chuẩn</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td colspan="3" class="text-muted small">Lưu ý: Nếu bàn chân bè ngang, bạn nên tăng lên 1 size để mang thoải mái hơn.</td>
+              </tr>
+            </tfoot>
+          </table>
+
+          <p>Đặt hàng trực tiếp hoặc liên hệ shop nếu bạn cần tư vấn thêm về size dép trước khi mua.</p>
+        </article>
+
+        <article class="blog-post mt-4">
+          <h2 class="blog-post-title mb-2">Đặc điểm nổi bật</h2>
+          <p class="blog-post-meta text-muted">Cập nhật thông tin sản phẩm Dép shondo học sinh</p>
+
+          <p>Sản phẩm được hoàn thiện tỉ mỉ với các ưu điểm vượt trội:</p>
+          <ul>
+            <li>Đế Phylon cao cấp siêu nhẹ, đàn hồi tốt, giảm áp lực lên gót chân.</li>
+            <li>Mặt đế thiết kế rãnh chống trơn trượt an toàn trên nền gạch ướt.</li>
+            <li>Quai dù dệt chắc chắn, không phai màu, khóa dán bền bỉ theo thời gian.</li>
+          </ul>
+          <p>Dễ dàng phối cùng đồng phục đi học, quần jean, quần kaki hay trang phục dạo phố cuối tuần.</p>
+        </article>
+
+        <nav class="blog-pagination my-4" aria-label="Pagination">
+          <a class="btn btn-outline-primary rounded-pill" href="index.html">Xem thêm sản phẩm</a>
+          <a class="btn btn-outline-secondary rounded-pill disabled">Hết danh sách</a>
+        </nav>
+      </div>
+
+      <!-- Cột phải: Sidebar -->
+      <div class="col-md-4">
+        <div class="position-sticky" style="top: 2rem;">
+          <div class="p-4 mb-3 bg-light rounded">
+            <h4 class="fst-italic">About</h4>
+            <p class="mb-0">Shop thời trang trẻ trung chuyên các mẫu áo thun, áo sơ mi, mũ và giày dép giá tốt, dễ mặc hằng ngày.</p>
+          </div>
+
+          <div class="p-4">
+            <h4 class="fst-italic">Danh mục sản phẩm</h4>
+            <ul class="list-unstyled mb-0">
+              <li><a href="chitiet.html">Áo Đại Bàng (150k)</a></li>
+              <li><a href="index.html">Áo thun (200k)</a></li>
+              <li><a href="index.html">Áo nỉ (250k)</a></li>
+              <li><a href="index.html">Áo Sơ mi (200k)</a></li>
+              <li><a href="index.html">Mũ (80k)</a></li>
+              <li><a href="index.html">Dép (80k)</a></li>
+              <li><a href="shondo.html" class="fw-bold">Dép shondo học sinh (489k)</a></li>
+              <li><a href="index.html">Giày thể thao (300k)</a></li>
+            </ul>
+          </div>
+
+          <div class="p-4">
+            <h4 class="fst-italic">Elsewhere</h4>
+            <ol class="list-unstyled">
+              <li><a href="#">GitHub</a></li>
+              <li><a href="#">Instagram</a></li>
+              <li><a href="https://www.facebook.com/gia.phat.932343" target="_blank">Facebook</a></li>
+            </ol>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

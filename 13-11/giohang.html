@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Trang con sản phẩm</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-sm navbar-dark bg-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html">Logo</a>
+    <ul class="navbar-nav me-auto">
+      <li class="nav-item"><a class="nav-link" href="index.html">Trang chủ</a></li>
+      <li class="nav-item"><a class="nav-link active" href="trangcon.html">Sản phẩm</a></li>
+      <li class="nav-item"><a class="nav-link" href="lienhe.html">Liên hệ</a></li>
+    </ul>
+    <button class="btn btn-primary" type="button">
+      <i class="bi bi-cart"></i> Giỏ hàng (<span id="count">0</span>)
+    </button>
+  </div>
+</nav>
+
+<div class="container my-5">
+  <div class="row align-items-center g-4">
+    <div class="col-md-5">
+      <img src="buoi11/daibangxanh.jpg" class="img-fluid rounded" alt="Áo Đại Bàng">
+    </div>
+    <div class="col-md-7">
+      <h3>Áo Đại Bàng</h3>
+      <p class="text-danger fw-bold fs-4">Giá 150k</p>
+      <p>Chất liệu cotton thoáng mát, dễ phối đồ.</p>
+      <input type="number" id="qty" class="form-control w-25 mb-3" value="1" min="1">
+      <button id="add" class="btn btn-primary">Thêm vào giỏ hàng</button>
+      <a href="index.html" class="btn btn-secondary">Quay lại</a>
+    </div>
+  </div>
+</div>
+
+<script>
+  let total = 0;
+  document.getElementById('add').onclick = () => {
+    total += Number(document.getElementById('qty').value) || 1;
+    document.getElementById('count').textContent = total;
+  };
+</script>
+
+</body>
+</html>
